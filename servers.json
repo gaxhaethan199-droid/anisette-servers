@@ -110,5 +110,15 @@
             "address": "https://anisette.lillq.me",
             "kind": 2
         }
+        {
+            "name": "StikStore (ani3)",
+            "address": "https://ani3.stikstore.app",
+            "kind": 2
+        },
+        {
+            "name": "iLoader",
+            "address": "https://iloader.app",
+            "kind": 2
+        },   
     ]
 }
